@@ -10,4 +10,6 @@ for grade in exam_results:
         grade["passed"] = True
     else:
         grade["passed"] = False
+    print(f"Name: {grade['student_name']}, Status: {grade['passed']}")
 print(exam_results)
+
